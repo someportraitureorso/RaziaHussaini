@@ -1,23 +1,75 @@
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <title>Home page</title>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width" />
-    <!--
-      Need a visual blank slate?
-      Remove all code in `styles.css`!
-    -->
-    <link rel="stylesheet" href="styles.css" />
-    <script type="module" src="script.js"></script>
-  </head>
-  <body>
-    <nav>
-      <a href="/" aria-current="page">Home</a>
-      <a href="/page2.html">Other page</a>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Razia Hussaini – Foto, Film, Grafikdesign & Web</title>
+  <!-- Schmale Display-Schrift (Bebas Neue / Oswald) + klare Leseschrift (Inter) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Oswald:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="top-header">
+    <nav class="side-nav" aria-label="Hauptnavigation">
+      <a href="about.html">ABOUT</a>
+      <a href="index.html" class="active">WORK</a>
+      <a href="contact.html">CONTACT</a>
     </nav>
-    <main>
-      <h1 style="color: blue; margin: 50px " >Razia Hussaini</h1>
-    </main>
-  </body>
+
+    <a href="index.html" class="brand-name">Razia Hussaini</a>
+    <div class="header-spacer" aria-hidden="true"></div>
+  </header>
+
+  <main>
+    <!-- 2-Spalten-Galerie ohne Schnickschnack -->
+    <section class="work-grid">
+      <!-- Kachel 1: Film -->
+      <a href="projekt-film.html" class="work-tile">
+        <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=1200&q=80" alt="Image Films & Commercials" />
+        <div class="tile-overlay">
+          <h2>IMAGE FILMS | COMMERCIALS</h2>
+          <span>2027</span>
+        </div>
+      </a>
+
+      <!-- Kachel 2: Fotografie -->
+      <a href="projekt-foto.html" class="work-tile">
+        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1200&q=80" alt="Editorial & Portrait Photography" />
+        <div class="tile-overlay">
+          <h2>EDITORIAL | PORTRAIT</h2>
+          <span>2027</span>
+        </div>
+      </a>
+
+      <!-- Kachel 3: Grafikdesign / Branding -->
+      <a href="projekt-grafik.html" class="work-tile light-tile">
+        <div class="minimal-logo-preview">→X°</div>
+        <div class="tile-overlay">
+          <h2>BRAND IDENTITY | GRAPHIC DESIGN</h2>
+          <span>2027</span>
+        </div>
+      </a>
+
+      <!-- Kachel 4: Web & 3D / Code -->
+      <a href="projekt-web.html" class="work-tile">
+        <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80" alt="Web Development & Interactive" />
+        <div class="tile-overlay">
+          <h2>WEB DEVELOPMENT | INTERACTIVE</h2>
+          <span>2027</span>
+        </div>
+      </a>
+    </section>
+  </main>
+
+  <footer class="bottom-footer">
+    <p class="tagline">ART IS EVERYWHERE. DESIGN GIVES IT DIRECTION.</p>
+    <div class="legal-links">
+      <a href="impressum.html">IMPRESSUM</a> · <a href="datenschutz.html">DATENSCHUTZ</a>
+    </div>
+  </footer>
+
+</body>
 </html>
