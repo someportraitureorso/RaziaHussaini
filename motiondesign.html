@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Motion Design — Razia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Oswald:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="top-header">
+    <nav class="side-nav" aria-label="Hauptnavigation">
+      <div><a href="about.html">ABOUT</a></div>
+      <div><a href="index.html" class="active">WORK</a></div>
+      <div><a href="contact.html">CONTACT</a></div>
+    </nav>
+
+    <a href="index.html" class="brand-name" aria-label="Razia — Startseite">
+      <img src="pictures/Logo_Pink2.png" alt="Razia — Photo | Video | Digital Design" />
+    </a>
+  </header>
+
+  <main class="motion-minimal">
+    <article class="motion-item">
+      <div class="motion-box">
+        <video controls preload="metadata" poster="pictures/motion-buchhaltung-poster.jpg">
+          <source src="videos/buchhaltung-motion.mp4" type="video/mp4" />
+        </video>
+      </div>
+      <p class="motion-caption">
+        Job advertisement created for Exord to recruit for a bookkeeping position.
+      </p>
+    </article>
+
+    <article class="motion-item">
+      <div class="motion-box">
+        <video controls preload="metadata" poster="pictures/motion-exord-poster.jpg">
+          <source src="videos/exord-motion.mp4" type="video/mp4" />
+        </video>
+      </div>
+      <p class="motion-caption">
+        Exord was preparing to launch their new website, so I developed a social media motion to strengthen their online presence and support the launch.
+      </p>
+    </article>
+  </main>
+
+  <button type="button" class="scroll-top-btn" aria-label="Nach oben scrollen" onclick="window.scrollTo({ top: 0, behavior: 'smooth' })">
+    ↑
+  </button>
+
+</body>
+</html>

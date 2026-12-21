@@ -18,7 +18,10 @@
       <div><a href="contact.html">CONTACT</a></div>
     </nav>
 
-    <a href="index.html" class="brand-name">RAZIA HUSSAINI</a>
+   <a href="index.html" class="brand-name" aria-label="Razia – Startseite">
+  <img src="pictures/Logo_Pink2.png" alt="Razia – Photo | Video | Digital Design" />
+</a>
+
     <div class="header-spacer" aria-hidden="true"></div>
     <link rel="stylesheet" href="styles.css" />
   </header>
@@ -51,7 +54,7 @@
       </a>
 
       <!-- Container 3 -->
-      <a href="projekt-3.html" class="work-tile">
+      <a href="motiondesign.html" class="work-tile">
         <div class="icon-preview" aria-hidden="true">
           <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
             <polyline points="16 18 22 12 16 6"></polyline>
@@ -65,7 +68,7 @@
       </a>
 
       <!-- Container 4 -->
-      <a href="projekt-4.html" class="work-tile">
+      <a href="worldBuilding.html" class="work-tile">
         <div class="icon-preview" aria-hidden="true">
           <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
             <polyline points="16 18 22 12 16 6"></polyline>
@@ -79,7 +82,7 @@
       </a>
 
       <!-- Container 5 -->
-      <a href="projekt-5.html" class="work-tile">
+      <a href="graficUX.html" class="work-tile">
         <div class="icon-preview" aria-hidden="true">
           <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
             <polyline points="16 18 22 12 16 6"></polyline>
@@ -93,7 +96,7 @@
       </a>
 
       <!-- Container 6 -->
-      <a href="projekt-6.html" class="work-tile">
+      <a href="programming.html" class="work-tile">
         <div class="icon-preview" aria-hidden="true">
           <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
             <polyline points="16 18 22 12 16 6"></polyline>
@@ -108,6 +111,76 @@
     </section>
   </main>
 
+
+
+
+
+  <div id="exploreCursor" class="custom-cursor" aria-hidden="true">
+    <span class="custom-cursor-arrow">↳</span>
+    <span class="custom-cursor-label">look..</span>
+  </div>
+  
+  <script>
+    (() => {
+      const cursor = document.getElementById('exploreCursor');
+      const tiles = document.querySelectorAll('.work-tile');
+      if (!cursor || !tiles.length) return;
+  
+      // Kein Custom-Cursor auf Touch-Geräten
+      if (window.matchMedia('(pointer: coarse)').matches) return;
+  
+      let mouseX = 0;
+      let mouseY = 0;
+      let currentX = 0;
+      let currentY = 0;
+      let active = false;
+      let rafId = null;
+  
+      const move = (e) => {
+        mouseX = e.clientX;
+        mouseY = e.clientY;
+        if (!active) {
+          currentX = mouseX;
+          currentY = mouseY;
+        }
+        if (!rafId) {
+          rafId = requestAnimationFrame(tick);
+        }
+      };
+  
+      const tick = () => {
+        // Leichtes Nachziehen für flüssige Bewegung
+        currentX += (mouseX - currentX) * 0.22;
+        currentY += (mouseY - currentY) * 0.22;
+        cursor.style.transform = `translate3d(${currentX}px, ${currentY}px, 0) translate(-50%, -50%)`;
+        rafId = requestAnimationFrame(tick);
+      };
+  
+      tiles.forEach((tile) => {
+        tile.addEventListener('pointerenter', (e) => {
+          mouseX = e.clientX;
+          mouseY = e.clientY;
+          currentX = mouseX;
+          currentY = mouseY;
+          active = true;
+          cursor.classList.add('is-visible');
+          if (!rafId) rafId = requestAnimationFrame(tick);
+        });
+  
+        tile.addEventListener('pointermove', move);
+  
+        tile.addEventListener('pointerleave', () => {
+          active = false;
+          cursor.classList.remove('is-visible');
+        });
+      });
+  
+      document.addEventListener('pointerleave', () => {
+        active = false;
+        cursor.classList.remove('is-visible');
+      });
+    })();
+  </script>
 </body>
 <footer class="bottom-footer">
   <div class="footer-statement">ART IS EVERYWHERE. DESIGN GIVES IT DIRECTION.</div>
