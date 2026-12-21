@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Image Films | Commercials – Razia Hussaini</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Oswald:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="page-layout">
+
+  <header class="top-header">
+    <nav class="side-nav" aria-label="Hauptnavigation">
+      <div><a href="about.html">ABOUT</a></div>
+      <div><a href="index.html">WORK</a></div>
+      <div><a href="contact.html">CONTACT</a></div>
+    </nav>
+
+    <a href="index.html" class="brand-name">RAZIA HUSSAINI</a>
+    <div class="header-spacer" aria-hidden="true"></div>
+  </header>
+
+  <main class="project-detail">
+    <h1 class="page-heading">IMAGE FILMS | COMMERCIALS</h1>
+
+    <div class="project-description">
+      <p>
+        As part of my design projects, I developed image films for real clients, working from the initial concept through production and post production. Each project started with understanding the client's identity and finding a visual approach that could communicate what made the brand distinctive.
+      </p>
+      <p>
+        My work across the projects included concept development, camera work, directing, editing and color grading.
+      </p>
+    </div>
+
+    <!-- YouTube Film 1: Hier bei data-youtube-id deine echte YouTube-ID eintragen -->
+    <figure class="media-block">
+      <div class="youtube-preview" data-youtube-id="SrdnM4rrZg4" role="button" tabindex="0" aria-label="Video abspielen: ONE Fairtrade Lübeck">
+        <img src="https://i.ytimg.com/vi/SrdnM4rrZg4/maxresdefault.jpg" alt="ONE Fairtrade Lübeck Standbild" />
+        <span class="play-badge" aria-hidden="true">▶</span>
+      </div>
+      <figcaption>
+        <strong>ONE Fairtrade Lübeck</strong>
+        <span>„Soviel Arbeit, Leidenschaft und Bedacht, steckt in jedem Käffchen bei ONE“</span>
+      </figcaption>
+    </figure>
+
+    <!-- YouTube Film 2 -->
+    <figure class="media-block">
+      <div class="youtube-preview" data-youtube-id="wx9SRyPQc7k" role="button" tabindex="0" aria-label="Video abspielen: Don Vito">
+        <img src="https://i.ytimg.com/vi/wx9SRyPQc7k/maxresdefault.jpg" alt="Don Vito Standbild" />
+        <span class="play-badge" aria-hidden="true">▶</span>
+      </div>
+      <figcaption>
+        <strong>Don Vito</strong>
+        <span>„Home of the finest Pizza“</span>
+      </figcaption>
+    </figure>
+
+    <!-- YouTube Film 3 -->
+    <figure class="media-block">
+      <div class="youtube-preview" data-youtube-id="GJt8-ZvQxJk" role="button" tabindex="0" aria-label="Video abspielen: HBN Skincare Products">
+        <img src="https://i.ytimg.com/vi/GJt8-ZvQxJk/maxresdefault.jpg" alt="HBN Skincare Products Standbild" />
+        <span class="play-badge" aria-hidden="true">▶</span>
+      </div>
+      <figcaption>
+        <strong>HBN Skincare Products</strong>
+        <span>„Gentle touches, proof speaks louder than promises.“</span>
+      </figcaption>
+    </figure>
+
+    <!-- Weitere Projekte am Ende der Seite -->
+    <section class="related-projects">
+      <h3>YOU MAY ALSO LIKE</h3>
+      <div class="work-grid">
+        <a href="projekt-2.html" class="work-tile">
+          <div class="icon-preview" aria-hidden="true">
+            <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="16 18 22 12 16 6"></polyline>
+              <polyline points="8 6 2 12 8 18"></polyline>
+              <line x1="14" y1="4" x2="10" y2="20"></line>
+            </svg>
+          </div>
+          <div class="tile-overlay">
+            <h2>EDITORIAL | PORTRAIT</h2>
+            <span>2027</span>
+          </div>
+        </a>
+
+        <a href="projekt-4.html" class="work-tile">
+          <div class="icon-preview" aria-hidden="true">
+            <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="16 18 22 12 16 6"></polyline>
+              <polyline points="8 6 2 12 8 18"></polyline>
+              <line x1="14" y1="4" x2="10" y2="20"></line>
+            </svg>
+          </div>
+          <div class="tile-overlay">
+            <h2>WEB DEVELOPMENT | INTERACTIVE</h2>
+            <span>2027</span>
+          </div>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bottom-footer">
+    <div class="footer-statement">ART IS EVERYWHERE. DESIGN GIVES IT DIRECTION.</div>
+    <div class="footer-imprint">
+      <a href="impressum.html">IMPRESSUM</a>
+    </div>
+  </footer>
+
+  <!-- Wandelt das Standbild erst beim Klick in den laufenden YouTube-Player um -->
+  <script>
+    document.querySelectorAll('.youtube-preview').forEach((box) => {
+      const loadVideo = () => {
+        const videoId = box.dataset.youtubeId;
+        const iframe = document.createElement('iframe');
+        iframe.src = `https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&rel=0`;
+        iframe.title = 'YouTube Video Player';
+        iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+        iframe.allowFullscreen = true;
+        box.innerHTML = '';
+        box.appendChild(iframe);
+      };
+
+      box.addEventListener('click', loadVideo);
+      box.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          loadVideo();
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>

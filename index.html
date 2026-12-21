@@ -3,73 +3,116 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Razia Hussaini – Foto, Film, Grafikdesign & Web</title>
-  <!-- Schmale Display-Schrift (Bebas Neue / Oswald) + klare Leseschrift (Inter) -->
+  <title>Razia Hussaini</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Oswald:wght@500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
   <header class="top-header">
     <nav class="side-nav" aria-label="Hauptnavigation">
-      <a href="about.html">ABOUT</a>
-      <a href="index.html" class="active">WORK</a>
-      <a href="contact.html">CONTACT</a>
+      <div><a href="about.html">ABOUT</a></div>
+      <div><a href="index.html" class="active">WORK</a></div>
+      <div><a href="contact.html">CONTACT</a></div>
     </nav>
 
-    <a href="index.html" class="brand-name">Razia Hussaini</a>
+    <a href="index.html" class="brand-name">RAZIA HUSSAINI</a>
     <div class="header-spacer" aria-hidden="true"></div>
+    <link rel="stylesheet" href="styles.css" />
   </header>
 
   <main>
-    <!-- 2-Spalten-Galerie ohne Schnickschnack -->
     <section class="work-grid">
-      <!-- Kachel 1: Film -->
-      <a href="projekt-film.html" class="work-tile">
-        <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=1200&q=80" alt="Image Films & Commercials" />
+      <!-- Container 1 -->
+      <a href="film.html" class="work-tile">
+        <img
+          src="https://i.ytimg.com/vi/SrdnM4rrZg4/maxresdefault.jpg"
+          onerror="this.onerror=null; this.src='https://i.ytimg.com/vi/SrdnM4rrZg4/hqdefault.jpg';"
+          alt="Image Films & Commercials Vorschau"
+        />
         <div class="tile-overlay">
           <h2>IMAGE FILMS | COMMERCIALS</h2>
-          <span>2027</span>
+          
         </div>
       </a>
 
-      <!-- Kachel 2: Fotografie -->
-      <a href="projekt-foto.html" class="work-tile">
-        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1200&q=80" alt="Editorial & Portrait Photography" />
+      <!-- Container 2 -->
+      <a href="photo.html" class="work-tile">
+        <img
+          src="pictures/ModelLeder.JPG"
+          onerror="this.onerror=null; this.src='https://i.ytimg.com/vi/SrdnM4rrZg4/hqdefault.jpg';"
+          alt="Image Films & Commercials Vorschau"
+        />
         <div class="tile-overlay">
-          <h2>EDITORIAL | PORTRAIT</h2>
-          <span>2027</span>
+          <h2>PHOTOGRAPHY</h2>
         </div>
       </a>
 
-      <!-- Kachel 3: Grafikdesign / Branding -->
-      <a href="projekt-grafik.html" class="work-tile light-tile">
-        <div class="minimal-logo-preview">→X°</div>
+      <!-- Container 3 -->
+      <a href="projekt-3.html" class="work-tile">
+        <div class="icon-preview" aria-hidden="true">
+          <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="16 18 22 12 16 6"></polyline>
+            <polyline points="8 6 2 12 8 18"></polyline>
+            <line x1="14" y1="4" x2="10" y2="20"></line>
+          </svg>
+        </div>
         <div class="tile-overlay">
-          <h2>BRAND IDENTITY | GRAPHIC DESIGN</h2>
-          <span>2027</span>
+          <h2>MOTIONDESIGN</h2>
         </div>
       </a>
 
-      <!-- Kachel 4: Web & 3D / Code -->
-      <a href="projekt-web.html" class="work-tile">
-        <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80" alt="Web Development & Interactive" />
+      <!-- Container 4 -->
+      <a href="projekt-4.html" class="work-tile">
+        <div class="icon-preview" aria-hidden="true">
+          <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="16 18 22 12 16 6"></polyline>
+            <polyline points="8 6 2 12 8 18"></polyline>
+            <line x1="14" y1="4" x2="10" y2="20"></line>
+          </svg>
+        </div>
         <div class="tile-overlay">
-          <h2>WEB DEVELOPMENT | INTERACTIVE</h2>
-          <span>2027</span>
+          <h2>UNREAL ENGINE | BLENDER</h2>
+        </div>
+      </a>
+
+      <!-- Container 5 -->
+      <a href="projekt-5.html" class="work-tile">
+        <div class="icon-preview" aria-hidden="true">
+          <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="16 18 22 12 16 6"></polyline>
+            <polyline points="8 6 2 12 8 18"></polyline>
+            <line x1="14" y1="4" x2="10" y2="20"></line>
+          </svg>
+        </div>
+        <div class="tile-overlay">
+          <h2> GRAFIC DESIGN| UX/UI DESIGN</h2>
+        </div>
+      </a>
+
+      <!-- Container 6 -->
+      <a href="projekt-6.html" class="work-tile">
+        <div class="icon-preview" aria-hidden="true">
+          <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="16 18 22 12 16 6"></polyline>
+            <polyline points="8 6 2 12 8 18"></polyline>
+            <line x1="14" y1="4" x2="10" y2="20"></line>
+          </svg>
+        </div>
+        <div class="tile-overlay">
+          <h2> PROGRAMMING </h2>
         </div>
       </a>
     </section>
   </main>
 
-  <footer class="bottom-footer">
-    <p class="tagline">ART IS EVERYWHERE. DESIGN GIVES IT DIRECTION.</p>
-    <div class="legal-links">
-      <a href="impressum.html">IMPRESSUM</a> · <a href="datenschutz.html">DATENSCHUTZ</a>
-    </div>
-  </footer>
-
 </body>
+<footer class="bottom-footer">
+  <div class="footer-statement">ART IS EVERYWHERE. DESIGN GIVES IT DIRECTION.</div>
+  <div class="footer-imprint">
+    <a href="impressum.html">IMPRESSUM</a>
+  </div>
+</footer>
 </html>
