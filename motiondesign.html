@@ -26,9 +26,10 @@
   <main class="motion-minimal">
     <article class="motion-item">
       <div class="motion-box">
-        <video controls preload="metadata" poster="pictures/motion-buchhaltung-poster.jpg">
-          <source src="videos/buchhaltung-motion.mp4" type="video/mp4" />
-        </video>
+        <div class="youtube-preview" data-youtube-id="hyqstEb0028" role="button" tabindex="0" aria-label="Video abspielen: ExordJobanzeige">
+          <img src="https://i.ytimg.com/vi/hyqstEb0028/maxresdefault.jpg" alt="Exordjobanzeige Standbild" />
+          <span class="play-badge" aria-hidden="true">▶</span>
+        </div>
       </div>
       <p class="motion-caption">
         Job advertisement created for Exord to recruit for a bookkeeping position.
@@ -37,9 +38,10 @@
 
     <article class="motion-item">
       <div class="motion-box">
-        <video controls preload="metadata" poster="pictures/motion-exord-poster.jpg">
-          <source src="videos/exord-motion.mp4" type="video/mp4" />
-        </video>
+        <div class="youtube-preview" data-youtube-id="uKmt0kPjHe0" role="button" tabindex="0" aria-label="Video abspielen: ExordStageWeb">
+          <img src="https://i.ytimg.com/vi/uKmt0kPjHe0/maxresdefault.jpg" alt="ExordStageWeb Standbild" />
+          <span class="play-badge" aria-hidden="true">▶</span>
+        </div>
       </div>
       <p class="motion-caption">
         Exord was preparing to launch their new website, so I developed a social media motion to strengthen their online presence and support the launch.
@@ -50,6 +52,41 @@
   <button type="button" class="scroll-top-btn" aria-label="Nach oben scrollen" onclick="window.scrollTo({ top: 0, behavior: 'smooth' })">
     ↑
   </button>
-
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const previews = document.querySelectorAll('.youtube-preview[data-youtube-id]');
+  
+      const activatePlayer = (el) => {
+        if (el.dataset.loaded === 'true') return;
+        const id = el.dataset.youtubeId;
+        const label = el.getAttribute('aria-label') || 'YouTube Video';
+  
+        const iframe = document.createElement('iframe');
+        iframe.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0`;
+        iframe.title = label;
+        iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+        iframe.allowFullscreen = true;
+        iframe.loading = 'eager';
+        iframe.style.width = '100%';
+        iframe.style.height = '100%';
+        iframe.style.border = '0';
+  
+        el.dataset.loaded = 'true';
+        el.innerHTML = '';
+        el.appendChild(iframe);
+      };
+  
+      previews.forEach((el) => {
+        el.addEventListener('click', () => activatePlayer(el));
+        el.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            activatePlayer(el);
+          }
+        });
+      });
+    });
+  </script>
+  
 </body>
 </html>

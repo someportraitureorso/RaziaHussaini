@@ -5,8 +5,8 @@
 }
 
 body {
-  background-color: #121212;
-  color: #e5e5e5;
+  background-color: #ffffff;
+  color: #121212;
   font-family: 'Inter', system-ui, -apple-system, sans-serif;
   -webkit-font-smoothing: antialiased;
 }
@@ -46,7 +46,7 @@ body {
   gap: 3.5rem; /* Großzügiger Abstand zwischen den 3 Links */
   padding: 0.9rem 0;
   border-top: 1px solid #33ff66; /* Feine Trennung zum Logo */
-  border-bottom: 1px solid #33ff66;/* Optional: auch unten für ruhigen Abschluss zum Grid */
+  border-bottom: 1px solid #33ff66; /* Optional: auch unten für ruhigen Abschluss zum Grid */
 }
 
 .side-nav div {
@@ -58,7 +58,7 @@ body {
   font-size: 12px;
   font-weight: 500;
   line-height: 1;
-  letter-spacing: 0.22em; 
+  letter-spacing: 0.22em;
   text-transform: uppercase;
   color: #33ff66;
   text-decoration: none;
@@ -112,7 +112,7 @@ body {
   position: relative;
   display: block;
   aspect-ratio: 16 / 10;
-  background-color: #1c1c1c;
+  background-color: #efefef;
   overflow: hidden;
   text-decoration: none;
 }
@@ -133,20 +133,20 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  color: #555555;
+  color: #666666;
   transition: transform 0.4s ease, color 0.3s ease;
 }
 
 .work-tile:hover .icon-preview {
   transform: scale(1.08);
-  color: #333333;
+  color: #121212;
 }
 
 .work-tile:hover img {
   transform: scale(1.04);
 }
 
-/* Hover-Overlay mit Projekttitel & Jahr */
+/* Hover-Overlay mit Projekttitel & Jahr (bewusst unverändert weiß auf dunklem Overlay) */
 .tile-overlay {
   position: absolute;
   inset: 0;
@@ -188,18 +188,18 @@ body {
 
 .footer-statement {
   font-family: 'Oswald', sans-serif;
-  font-size: 16px; 
+  font-size: 16px;
   font-weight: 500;
   letter-spacing: 0.05em;
-  color: #FF33CC;
+  color: #ff33cc;
   margin-bottom: 0.75rem;
 }
 
 .footer-imprint a {
   font-family: 'Oswald', sans-serif;
-  font-size: 12px; 
+  font-size: 12px;
   letter-spacing: 0.04em;
-  color: #ffffff; 
+  color: #121212;
   text-decoration: none;
 }
 
@@ -228,12 +228,12 @@ body.page-layout {
   font-size: 24px;
   font-weight: 500;
   letter-spacing: 0.04em;
-  color: #ffffff;
+  color: #121212;
   margin-bottom: 4.5rem;
 }
 
 .about-text {
-  color: #a3a3a3;
+  color: #4a4a4a;
   font-size: 0.92rem;
   line-height: 1.65;
 }
@@ -244,11 +244,9 @@ body.page-layout {
 
 .skills-line {
   margin-top: 1.75rem;
-  color: #b5b5b5;
+  color: #333333;
   font-size: 0.88rem;
 }
-
-
 
 /* Contact Seite */
 .contact-main {
@@ -284,7 +282,7 @@ body.page-layout {
   font-size: 20px;
   font-weight: 500;
   letter-spacing: 0.04em;
-  color: #ffffff;
+  color: #121212;
   margin-bottom: 3rem;
 }
 
@@ -293,7 +291,7 @@ body.page-layout {
 }
 
 .contact-info p {
-  color: #a3a3a3;
+  color: #4a4a4a;
   font-size: 0.92rem;
 }
 
@@ -304,26 +302,26 @@ body.page-layout {
 }
 
 .social-icons a {
-  color: #ffffff;
+  color: #121212;
   transition: color 0.2s ease, transform 0.2s ease;
   display: inline-flex;
 }
 
 .social-icons a:hover {
-  color: #777777;
+  color: #666666;
   transform: translateY(-2px);
 }
 
 .phone-number a {
-  color: #a3a3a3;
+  color: #4a4a4a;
   text-decoration: none;
 }
 
 .phone-number a:hover {
-  color: #ffffff;
+  color: #121212;
 }
 
-/* Formularfelder im dunklen Minimal-Stil */
+/* Formularfelder im hellen Minimal-Stil */
 .contact-form {
   display: flex;
   flex-direction: column;
@@ -333,9 +331,9 @@ body.page-layout {
 .contact-form input,
 .contact-form textarea {
   width: 100%;
-  background-color: #1c1c1c;
-  border: 1px solid #2e2e2e;
-  color: #e5e5e5;
+  background-color: #f5f5f5;
+  border: 1px solid #d4d4d4;
+  color: #121212;
   font-family: 'Inter', system-ui, sans-serif;
   font-size: 0.9rem;
   padding: 0.85rem 1rem;
@@ -345,19 +343,19 @@ body.page-layout {
 
 .contact-form input::placeholder,
 .contact-form textarea::placeholder {
-  color: #777777;
+  color: #737373;
 }
 
 .contact-form input:focus,
 .contact-form textarea:focus {
-  border-color: #777777;
+  border-color: #121212;
 }
 
 .submit-btn {
   align-self: flex-start;
   background-color: transparent;
-  border: 1px solid #ffffff;
-  color: #ffffff;
+  border: 1px solid #121212;
+  color: #121212;
   font-family: 'Oswald', sans-serif;
   font-size: 14px;
   letter-spacing: 0.06em;
@@ -367,9 +365,9 @@ body.page-layout {
 }
 
 .submit-btn:hover {
-  background-color: #777777;
-  border-color: #777777;
-  color: #121212;
+  background-color: #121212;
+  border-color: #121212;
+  color: #ffffff;
 }
 
 /*Film */
@@ -392,7 +390,7 @@ body.page-layout {
   max-width: 740px;
   margin: 0 auto 4.5rem;
   text-align: center;
-  color: #a3a3a3;
+  color: #4a4a4a;
   font-size: 0.92rem;
   line-height: 1.65;
 }
@@ -409,7 +407,7 @@ body.page-layout {
 .youtube-preview {
   position: relative;
   aspect-ratio: 16 / 9;
-  background-color: #1c1c1c;
+  background-color: #efefef;
   overflow: hidden;
   cursor: pointer;
 }
@@ -436,33 +434,34 @@ body.page-layout {
   transform: translate(-50%, -50%);
   width: 64px;
   height: 64px;
-  background-color: rgba(255, 255, 255, 0.92);
-  color: #121212;
+  background-color: rgba(18, 18, 18, 0.9);
+  color: #ffffff;
   border-radius: 50%;
   display: grid;
   place-items: center;
   font-size: 1.25rem;
   padding-left: 4px;
   pointer-events: none;
-  transition: transform 0.25s ease, background-color 0.25s ease;
+  transition: transform 0.25s ease, background-color 0.25s ease, color 0.25s ease;
 }
 
 .youtube-preview:hover .play-badge {
   transform: translate(-50%, -50%) scale(1.08);
-  background-color: #c8ff00;
+  background-color: #33ff66;
+  color: #121212;
 }
 
 .media-block figcaption {
   text-align: center;
   margin-top: 1.25rem;
   font-size: 0.85rem;
-  color: #8f8f8f;
+  color: #595959;
 }
 
 .media-block figcaption strong {
   display: block;
   font-weight: 500;
-  color: #cccccc;
+  color: #121212;
   margin-bottom: 0.35rem;
 }
 
@@ -476,7 +475,7 @@ body.page-layout {
   font-size: 18px;
   font-weight: 500;
   letter-spacing: 0.04em;
-  color: #ffffff;
+  color: #121212;
   margin-bottom: 1rem;
 }
 
@@ -484,7 +483,6 @@ body.page-layout {
   padding: 0;
   margin-bottom: 0;
 }
-
 
 /* Photography Seite */
 .photo-main {
@@ -508,7 +506,7 @@ body.page-layout {
   text-align: center;
   margin-top: 1.5rem;
   font-size: 0.85rem;
-  color: #8f8f8f;
+  color: #595959;
 }
 
 /* Layout 1: Commercial */
@@ -543,7 +541,7 @@ body.page-layout {
 /* Einzelne Kacheln */
 .collage-item {
   position: relative;
-  background-color: #1c1c1c;
+  background-color: #efefef;
   border: 0;
   padding: 0;
   overflow: hidden;
@@ -564,7 +562,7 @@ body.page-layout {
 }
 
 .collage-item.active {
-  outline: 1.5px solid #c8ff00;
+  outline: 1.5px solid #33ff66;
   outline-offset: -1.5px;
 }
 
@@ -612,15 +610,16 @@ body.page-layout {
   right: 2rem;
   background: none;
   border: 0;
-  color: #b5b5b5;
+  color: #e5e5e5;
   font-size: 1.6rem;
   cursor: pointer;
   line-height: 1;
 }
 
 .lightbox-close:hover {
-  color: #c8ff00;
+  color: #33ff66;
 }
+
 /* Custom Cursor "↳ EXPLORE" für Projektkacheln auf index.html */
 @media (hover: hover) and (pointer: fine) {
   .work-tile,
@@ -640,7 +639,7 @@ body.page-layout {
   align-items: center;
   gap: 0.45rem;
   padding: 0.45rem 0.75rem;
-  color: #33ff66; /* Neue Cursor-Farbe mit # */
+  color: #33ff66; 
   font-family: 'Inter', sans-serif;
   font-size: 0.75rem;
   font-weight: 500;
@@ -668,7 +667,7 @@ body.page-layout {
 
 /*Motiondesign*/
 
-/* Motion Design Seite (minimalistisch & groß) */
+/* Motion Design Seite */
 .motion-minimal {
   max-width: 1120px;
   margin: 0 auto;
@@ -691,7 +690,7 @@ body.page-layout {
   position: relative;
   width: 100%;
   aspect-ratio: 16 / 9;
-  background-color: #181818;
+  background-color: #efefef;
   overflow: hidden;
 }
 
@@ -710,7 +709,7 @@ body.page-layout {
   font-size: 0.78rem;
   font-weight: 300;
   line-height: 1.5;
-  color: #b5b5b5;
+  color: #4a4a4a;
 }
 
 .scroll-top-btn {
@@ -720,9 +719,9 @@ body.page-layout {
   width: 36px;
   height: 36px;
   border-radius: 50%;
-  border: 1px solid rgba(255, 255, 255, 0.25);
-  background-color: rgba(35, 35, 35, 0.9);
-  color: #d5d5d5;
+  border: 1px solid rgba(18, 18, 18, 0.25);
+  background-color: rgba(255, 255, 255, 0.92);
+  color: #121212;
   font-size: 0.9rem;
   cursor: pointer;
   display: inline-flex;
@@ -742,3 +741,251 @@ body.page-layout {
     gap: 3rem;
   }
 }
+
+/*Impressum*/
+.legal-wrapper {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 2.5rem 2rem 5rem;
+}
+
+.legal-kicker {
+  font-family: 'Inter', sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: #33ff66;
+  margin-bottom: 0.75rem;
+}
+
+.legal-title {
+  font-family: 'Oswald', sans-serif;
+  font-size: clamp(2.2rem, 4vw, 3.2rem);
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: #121212;
+  line-height: 1.05;
+  padding-bottom: 1.5rem;
+  margin-bottom: 2.5rem;
+  border-bottom: 1px solid rgba(18, 18, 18, 0.14);
+}
+
+.legal-section {
+  margin-bottom: 2.25rem;
+}
+
+.legal-section h2 {
+  font-family: 'Oswald', sans-serif;
+  font-size: 1.15rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #121212;
+  margin-bottom: 0.65rem;
+}
+
+.legal-section p {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 300;
+  line-height: 1.75;
+  color: #3d3d3d;
+  margin-bottom: 0.75rem;
+}
+
+.legal-section a {
+  color: #121212;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(51, 255, 102, 0.75);
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.legal-section a:hover {
+  color: #33ff66;
+  border-bottom-color: #33ff66;
+}
+
+.legal-note {
+  margin-top: 3rem;
+  padding: 1.1rem 1.25rem;
+  border-left: 2px solid #33ff66;
+  background: rgba(18, 18, 18, 0.03);
+  font-size: 0.85rem;
+  line-height: 1.65;
+  color: #595959;
+}
+
+.site-footer {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 1.75rem 2rem 2.5rem;
+  border-top: 1px solid rgba(18, 18, 18, 0.14);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  font-family: 'Inter', sans-serif;
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #595959;
+}
+
+.site-footer nav {
+  display: flex;
+  gap: 2rem;
+}
+
+.site-footer a {
+  color: #4a4a4a;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.site-footer a:hover,
+.site-footer a.active {
+  color: #33ff66;
+}
+
+/* GraficUX */
+
+.gux-main {
+  flex: 1;
+  max-width: 1000px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 2rem 2rem 5rem;
+}
+
+.gux-section {
+  margin-bottom: 5.5rem;
+}
+
+.gux-section-header {
+  text-align: center;
+  margin-bottom: 3rem;
+  padding-bottom: 0.9rem;
+  border-bottom: 1px solid rgba(18, 18, 18, 0.14);
+}
+
+.gux-kicker {
+  display: block;
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #33ff66;
+  margin-bottom: 0.35rem;
+}
+
+.gux-section-header h2 {
+  font-family: 'Oswald', sans-serif;
+  font-size: 1.5rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: #121212;
+}
+
+/* Figma-Case: groß mittig + Text zentriert darunter */
+.gux-case-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.gux-case-copy {
+  max-width: 740px;
+  text-align: center;
+}
+
+.gux-case-copy h3 {
+  font-family: 'Oswald', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  margin-bottom: 0.75rem;
+  color: #121212;
+}
+
+.gux-case-copy p {
+  font-size: 0.92rem;
+  line-height: 1.65;
+  color: #4a4a4a;
+}
+
+.gux-case-copy p + p {
+  margin-top: 1rem;
+}
+
+.gux-grid-2 {
+  display: flex;
+  flex-direction: column;
+  gap: 4.5rem;
+}
+
+.gux-card {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.gux-media-frame {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background-color: #efefef;
+  overflow: hidden;
+}
+
+.gux-media-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.gux-card figcaption {
+  max-width: 680px;
+  margin-top: 1.15rem;
+  text-align: center;
+  font-size: 0.85rem;
+  line-height: 1.55;
+  color: #595959;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.gux-card figcaption strong {
+  color: #121212;
+  font-weight: 500;
+}
+
+/* Figma Embed */
+.gux-media-figma {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 1px solid rgba(18, 18, 18, 0.12);
+}
+
+.gux-media-figma iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .gux-main {
+    padding: 1.5rem 1rem 4rem;
+  }
+
+  .gux-grid-2 {
+    gap: 3.5rem;
+  }
+}
+
