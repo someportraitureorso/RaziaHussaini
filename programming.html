@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Programming — Razia Hussaini</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Oswald:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand-mark" href="index.html">RAZIA HUSSAINI</a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="photography.html">Photography</a>
+      <a href="film.html">Film</a>
+      <a href="motion.html">Motion</a>
+      <a href="graficUX.html">Graphic &amp; UX</a>
+      <a href="programming.html" aria-current="page">Programming</a>
+    </nav>
+  </header>
+
+  <main class="prg-main">
+    <!-- 01. Current Website -->
+    <section class="prg-section" aria-labelledby="sec-current-site">
+      <div class="prg-section-header">
+        <span class="prg-kicker">01 / Live Portfolio</span>
+        <h2 id="sec-current-site">Current Website</h2>
+      </div>
+
+      <figure class="prg-card">
+        <div class="prg-media-frame">
+          <img src="pictures/Screenshot 2026-12-27 at 21.00.16.jpg" alt="Overview of the current portfolio website and programming status" />
+        </div>
+        <figcaption>
+          <strong>raziahussaini.pages.dev</strong>
+          <span>Minimalist cross-media portfolio built with semantic HTML, CSS, and vanilla JS; deployed via GitHub and Cloudflare Pages.</span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- 02. University Projects -->
+    <section class="prg-section" aria-labelledby="sec-uni-projects">
+      <div class="prg-section-header">
+        <span class="prg-kicker">02 / University</span>
+        <h2 id="sec-uni-projects">Selected Code Projects</h2>
+      </div>
+
+      <div class="prg-grid">
+        <!-- Mücke (Java Game) -->
+        <figure class="prg-card" data-repo-card data-repo-url="">
+          <div class="prg-media-frame prg-media-frame--dark">
+            <img
+              class="prg-repo-preview"
+              src="pictures/MueckeSoftware.jpeg"
+              alt="Muecke Java game showing 30-second countdown, score counter, and 2x2 grid"
+            />
+            <a
+              class="prg-git-badge"
+              href="#repo-muecke"
+              data-repo-link
+              data-placeholder-url="https://github.com/RaziaHussaini/REPLACE-WITH-MUECKE-REPO"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Open Mücke Git repository"
+            >
+              Git Repo (placeholder)
+            </a>
+          </div>
+          <figcaption>
+            <strong>Mücke — Java Reflex Game</strong>
+            <span>Desktop game where players swat as many mosquitoes as possible within 30 seconds, tracking remaining time, score, and a 2×2 target grid.</span>
+          </figcaption>
+        </figure>
+
+        <!-- GoLoco (Web Platform) -->
+        <figure class="prg-card" data-repo-card data-repo-url="">
+          <div class="prg-media-frame prg-media-frame--dark">
+            <img
+              class="prg-repo-preview"
+              src="pictures/GoLoco.jpg"
+              alt="GoLoco travel community landing page with mission statement and four-step guide"
+            />
+            <a
+              class="prg-git-badge"
+              href="#repo-goloco"
+              data-repo-link
+              data-placeholder-url="https://github.com/RaziaHussaini/REPLACE-WITH-GOLOCO-REPO"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Open GoLoco Git repository"
+            >
+              Git Repo (placeholder)
+            </a>
+          </div>
+          <figcaption>
+            <strong>GoLoco — Travel Community Web App</strong>
+            <span>Platform to discover, rate, and share restaurants, sights, and travel experiences via user profiles, posts, comments, and community onboarding.</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bottom-footer">
+    <p class="footer-statement">PHOTOGRAPHY · FILM · MOTION · DESIGN · CODE</p>
+    <p class="footer-imprint"><a href="impressum.html">impressum</a></p>
+  </footer>
+
+  <script>
+    // Replace data-repo-url on each [data-repo-card] with the final GitHub URL once ready.
+    document.querySelectorAll('[data-repo-card]').forEach((card) => {
+      const repoUrl = (card.dataset.repoUrl || '').trim();
+      const link = card.querySelector('[data-repo-link]');
+      if (!link) return;
+
+      if (repoUrl) {
+        link.href = repoUrl;
+        link.textContent = 'View on GitHub';
+        link.classList.add('is-ready');
+      } else {
+        link.addEventListener('click', (event) => {
+          event.preventDefault();
+        });
+      }
+    });
+  </script>
+</body>
+</html>

@@ -888,7 +888,7 @@ body.page-layout {
   color: #121212;
 }
 
-/* Figma-Case: groß mittig + Text zentriert darunter */
+/* Figma case study: large & centered with text below */
 .gux-case-card {
   display: flex;
   flex-direction: column;
@@ -978,14 +978,192 @@ body.page-layout {
   border: 0;
   display: block;
 }
+/* Book cover frame (16:9 with dark background for full-wrap & mockup slides) */
+.gux-media-frame--cover {
+  aspect-ratio: 16 / 9;
+  background-color: #121212;
+}
+
+/* Carousel inside existing frame (swipe/scroll + dots) */
+.gux-carousel {
+  position: relative;
+  overflow: hidden;
+}
+
+.gux-carousel-track {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+.gux-carousel-track::-webkit-scrollbar {
+  display: none;
+}
+
+.gux-carousel-slide {
+  flex: 0 0 100%;
+  width: 100%;
+  height: 100%;
+  scroll-snap-align: start;
+}
+
+.gux-carousel-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.gux-carousel-slide--fill img {
+  object-fit: cover;
+}
+
+.gux-carousel-dots {
+  position: absolute;
+  left: 50%;
+  bottom: 0.85rem;
+  transform: translateX(-50%);
+  z-index: 3;
+  display: flex;
+  gap: 0.5rem;
+}
+
+.gux-carousel-dot {
+  width: 8px;
+  height: 8px;
+  padding: 0;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  background: transparent;
+  cursor: pointer;
+}
+
+.gux-carousel-dot.is-active {
+  background-color: #33ff66;
+  border-color: #33ff66;
+}
+
+
+/*Programmieren*/
+/* Programming */
+.prg-main {
+  flex: 1;
+  max-width: 1000px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 2rem 2rem 5rem;
+}
+
+.prg-section {
+  margin-bottom: 5.5rem;
+}
+
+.prg-section-header {
+  text-align: center;
+  margin-bottom: 3rem;
+  padding-bottom: 0.9rem;
+  border-bottom: 1px solid rgba(18, 18, 18, 0.14);
+}
+
+.prg-kicker {
+  display: block;
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #33ff66;
+  margin-bottom: 0.35rem;
+}
+
+.prg-section-header h2 {
+  font-family: 'Oswald', sans-serif;
+  font-size: 1.5rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: #121212;
+}
+
+.prg-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 4.5rem;
+}
+
+.prg-card {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.prg-media-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background-color: #efefef;
+  overflow: hidden;
+}
+
+.prg-media-frame--dark {
+  background-color: #121212;
+}
+
+.prg-media-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.prg-git-badge {
+  position: absolute;
+  right: 1rem;
+  bottom: 1rem;
+  padding: 0.45rem 0.8rem;
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: #ffffff;
+  background-color: rgba(18, 18, 18, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.prg-git-badge.is-ready,
+.prg-git-badge:hover,
+.prg-git-badge:focus-visible {
+  border-color: #33ff66;
+  color: #33ff66;
+  outline: none;
+}
+
+.prg-card figcaption {
+  max-width: 720px;
+  margin-top: 1.15rem;
+  text-align: center;
+  font-size: 0.85rem;
+  line-height: 1.55;
+  color: #595959;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.prg-card figcaption strong {
+  color: #121212;
+  font-weight: 500;
+}
 
 @media (max-width: 768px) {
-  .gux-main {
+  .prg-main {
     padding: 1.5rem 1rem 4rem;
   }
 
-  .gux-grid-2 {
+  .prg-grid {
     gap: 3.5rem;
   }
 }
-
