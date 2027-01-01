@@ -67,17 +67,16 @@
       <!-- Rechte Spalte: Kontaktformular -->
       <div class="contact-form-wrapper">
         <h2>CONTACT BOX</h2>
-        <!-- Hinweis: Mit Formspree (kostenlos) oder mailto funktioniert der Versand auch ohne eigenes PHP-Backend -->
-        <form class="contact-form" action="mailto:razia.hussaini.official@gmail.com" method="post" enctype="text/plain">
+        <form class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="7af8b34c-02d3-46a8-b178-a93b51cdbb2c" />
           <input type="text" name="name" placeholder="Enter your Name" required />
           <input type="email" name="email" placeholder="Enter a valid email address" required />
           <textarea name="message" rows="5" placeholder="Enter your message" required></textarea>
-          <button type="submit" class="submit-btn">EINREICHEN</button>
+          <button type="submit" class="submit-btn">Submit</button>
         </form>
       </div>
     </div>
   </main>
-
   <footer class="bottom-footer">
     <div class="footer-statement">ART IS EVERYWHERE. DESIGN GIVES IT DIRECTION.</div>
     <div class="footer-imprint">
