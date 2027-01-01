@@ -34,7 +34,7 @@
       </p>
     </div>
 
-    <!-- YouTube Film 1: Hier bei data-youtube-id deine echte YouTube-ID eintragen -->
+    <!-- YouTube Film 1 -->
     <figure class="media-block">
       <div class="youtube-preview" data-youtube-id="SrdnM4rrZg4" role="button" tabindex="0" aria-label="Video abspielen: ONE Fairtrade Lübeck">
         <img src="https://i.ytimg.com/vi/SrdnM4rrZg4/maxresdefault.jpg" alt="ONE Fairtrade Lübeck Standbild" />
@@ -43,6 +43,8 @@
       <figcaption>
         <strong>ONE Fairtrade Lübeck</strong>
         <span>„Soviel Arbeit, Leidenschaft und Bedacht, steckt in jedem Käffchen bei ONE“</span>
+        <br>
+        <small class="project-meta">DJI Ronin 4D · Color Profile: D-Log · Edit: Premiere Pro</small>
       </figcaption>
     </figure>
 
@@ -55,6 +57,8 @@
       <figcaption>
         <strong>Don Vito</strong>
         <span>„Home of the finest Pizza“</span>
+        <br>
+        <small class="project-meta">DJI Ronin 4D · DJI Air 2 · Color Space: Rec.709 · Dolby Atmos · Pro Tools · Premiere Pro</small>
       </figcaption>
     </figure>
 
@@ -67,37 +71,27 @@
       <figcaption>
         <strong>HBN Skincare Products</strong>
         <span>„Gentle touches, proof speaks louder than promises.“</span>
+        <br>
+        <small class="project-meta">Sony Alpha 7 · Color Space: S-Log · Edit: Premiere Pro</small>
       </figcaption>
     </figure>
 
-    <!-- Weitere Projekte am Ende der Seite -->
+    <!-- Weitere Projekte am Ende der Seite (hardcoded: Photo & Grafik/UX) -->
     <section class="related-projects">
       <h3>YOU MAY ALSO LIKE</h3>
       <div class="work-grid">
-        <a href="projekt-2.html" class="work-tile">
-          <div class="icon-preview" aria-hidden="true">
-            <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-              <polyline points="16 18 22 12 16 6"></polyline>
-              <polyline points="8 6 2 12 8 18"></polyline>
-              <line x1="14" y1="4" x2="10" y2="20"></line>
-            </svg>
-          </div>
+        <a href="photography.html" class="work-tile">
+          <img src="pictures/ModelCapPink.JPG" alt="Photography Vorschau" />
           <div class="tile-overlay">
-            <h2>EDITORIAL | PORTRAIT</h2>
+            <h2>PHOTOGRAPHY</h2>
             <span>2027</span>
           </div>
         </a>
 
-        <a href="projekt-4.html" class="work-tile">
-          <div class="icon-preview" aria-hidden="true">
-            <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-              <polyline points="16 18 22 12 16 6"></polyline>
-              <polyline points="8 6 2 12 8 18"></polyline>
-              <line x1="14" y1="4" x2="10" y2="20"></line>
-            </svg>
-          </div>
+        <a href="graficUX.html" class="work-tile">
+          <img src="pictures/Visitenkarte.jpeg" alt="Graphic & UX Design Vorschau" />
           <div class="tile-overlay">
-            <h2>WEB DEVELOPMENT | INTERACTIVE</h2>
+            <h2>GRAPHIC &amp; UX DESIGN</h2>
             <span>2027</span>
           </div>
         </a>
@@ -112,8 +106,8 @@
     </div>
   </footer>
 
-  <!-- Wandelt das Standbild erst beim Klick in den laufenden YouTube-Player um -->
   <script>
+    // Wandelt das Standbild erst beim Klick in den laufenden YouTube-Player um
     document.querySelectorAll('.youtube-preview').forEach((box) => {
       const loadVideo = () => {
         const videoId = box.dataset.youtubeId;

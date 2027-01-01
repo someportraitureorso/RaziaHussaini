@@ -217,7 +217,7 @@ body.page-layout {
 
 .about-main {
   flex: 1;
-  max-width: 780px;
+  max-width: 1400px;
   margin: 0 auto;
   padding: 2.5rem 1.5rem 4rem;
   text-align: center;
@@ -369,16 +369,15 @@ body.page-layout {
   border-color: #121212;
   color: #ffffff;
 }
-
 /*Film */
 
-/* Film-Unterseite */
+/* Film-Unterseite: deutlich breiter, max. ~4 cm Rand links & rechts */
 .project-detail {
   flex: 1;
-  max-width: 1000px;
+  max-width: min(1440px, calc(100vw - 80px));
   width: 100%;
   margin: 0 auto;
-  padding: 2rem 2rem 4rem;
+  padding: 2rem clamp(16px, 2.5vw, 40px) 4rem;
 }
 
 .project-detail .page-heading {
@@ -387,7 +386,7 @@ body.page-layout {
 }
 
 .project-description {
-  max-width: 740px;
+  max-width: 1400px;
   margin: 0 auto 4.5rem;
   text-align: center;
   color: #4a4a4a;
@@ -417,13 +416,15 @@ body.page-layout {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center;
   border: 0;
   display: block;
+  transform: scale(1.34); /* Zoomt mittig rein, um 4:3-Balken zu kappen */
   transition: transform 0.4s ease, filter 0.3s ease;
 }
 
 .youtube-preview:hover img {
-  transform: scale(1.02);
+  transform: scale(1.38); /* Hover-Zoom leicht über dem Basis-Wert */
   filter: brightness(0.85);
 }
 
@@ -480,14 +481,23 @@ body.page-layout {
 }
 
 .related-projects .work-grid {
+  max-width: none;
   padding: 0;
   margin-bottom: 0;
 }
 
+@media (max-width: 768px) {
+  .project-detail {
+    max-width: 100%;
+    padding: 1.5rem 16px 3rem;
+  }
+}
+
+
 /* Photography Seite */
 .photo-main {
   flex: 1;
-  max-width: 1120px;
+  max-width: 1420px;
   width: 100%;
   margin: 0 auto;
   padding: 2rem 2rem 4rem;
@@ -669,7 +679,7 @@ body.page-layout {
 
 /* Motion Design Seite */
 .motion-minimal {
-  max-width: 1120px;
+  max-width: 1420px;
   margin: 0 auto;
   padding: 1.5rem 2rem 5rem;
   display: flex;
@@ -854,38 +864,14 @@ body.page-layout {
 
 .gux-main {
   flex: 1;
-  max-width: 1000px;
+  max-width: min(1440px, calc(100vw - 80px));
   width: 100%;
   margin: 0 auto;
-  padding: 2rem 2rem 5rem;
+  padding: 2rem clamp(16px, 2.5vw, 40px) 5rem;
 }
 
 .gux-section {
   margin-bottom: 5.5rem;
-}
-
-.gux-section-header {
-  text-align: center;
-  margin-bottom: 3rem;
-  padding-bottom: 0.9rem;
-  border-bottom: 1px solid rgba(18, 18, 18, 0.14);
-}
-
-.gux-kicker {
-  display: block;
-  font-size: 11px;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
-  color: #33ff66;
-  margin-bottom: 0.35rem;
-}
-
-.gux-section-header h2 {
-  font-family: 'Oswald', sans-serif;
-  font-size: 1.5rem;
-  font-weight: 500;
-  letter-spacing: 0.04em;
-  color: #121212;
 }
 
 /* Figma case study: large & centered with text below */
@@ -978,6 +964,7 @@ body.page-layout {
   border: 0;
   display: block;
 }
+
 /* Book cover frame (16:9 with dark background for full-wrap & mockup slides) */
 .gux-media-frame--cover {
   aspect-ratio: 16 / 9;
@@ -1047,43 +1034,13 @@ body.page-layout {
   border-color: #33ff66;
 }
 
-
-/*Programmieren*/
 /* Programming */
 .prg-main {
   flex: 1;
-  max-width: 1000px;
+  max-width: min(1440px, calc(100vw - 80px));
   width: 100%;
   margin: 0 auto;
-  padding: 2rem 2rem 5rem;
-}
-
-.prg-section {
-  margin-bottom: 5.5rem;
-}
-
-.prg-section-header {
-  text-align: center;
-  margin-bottom: 3rem;
-  padding-bottom: 0.9rem;
-  border-bottom: 1px solid rgba(18, 18, 18, 0.14);
-}
-
-.prg-kicker {
-  display: block;
-  font-size: 11px;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
-  color: #33ff66;
-  margin-bottom: 0.35rem;
-}
-
-.prg-section-header h2 {
-  font-family: 'Oswald', sans-serif;
-  font-size: 1.5rem;
-  font-weight: 500;
-  letter-spacing: 0.04em;
-  color: #121212;
+  padding: 2rem clamp(16px, 2.5vw, 40px) 5rem;
 }
 
 .prg-grid {
@@ -1116,6 +1073,18 @@ body.page-layout {
   height: 100%;
   object-fit: contain;
   display: block;
+}
+
+.prg-badge-group {
+  position: absolute;
+  right: 1rem;
+  bottom: 1rem;
+  display: flex;
+  gap: 0.5rem;
+}
+
+.prg-badge-group .prg-git-badge {
+  position: static;
 }
 
 .prg-git-badge {
@@ -1158,9 +1127,24 @@ body.page-layout {
   font-weight: 500;
 }
 
+.prg-inline-links {
+  margin-top: 0.25rem;
+}
+
+.prg-inline-links a {
+  color: #121212;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.prg-inline-links a:hover {
+  color: #33ff66;
+}
+
 @media (max-width: 768px) {
   .prg-main {
-    padding: 1.5rem 1rem 4rem;
+    max-width: 100%;
+    padding: 1.5rem 16px 4rem;
   }
 
   .prg-grid {

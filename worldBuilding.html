@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Worldbuilding — Razia Hussaini</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Oswald:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="page-layout">
+
+  <header class="top-header">
+    <nav class="side-nav" aria-label="Main navigation">
+      <div><a href="about.html">ABOUT</a></div>
+      <div><a href="index.html" class="active">WORK</a></div>
+      <div><a href="contact.html">CONTACT</a></div>
+    </nav>
+
+    <a href="index.html" class="brand-name" aria-label="Razia — Home">
+      <img src="pictures/Logo_Pink2.png" alt="Razia — Photo | Video | Digital Design" />
+    </a>
+    <div class="header-spacer" aria-hidden="true"></div>
+  </header>
+
+  <main class="project-detail">
+
+    <div class="project-description">
+      <p>
+        Until the full world is uploaded, enjoy this Unreal Engine made video.
+      </p>
+    </div>
+
+    <figure class="media-block">
+      <div class="youtube-preview" data-youtube-id="tN30Dkyv4mo" role="button" tabindex="0" aria-label="Play video: Unreal Engine Car Racing">
+        <img
+          src="https://i.ytimg.com/vi/tN30Dkyv4mo/maxresdefault.jpg"
+          onerror="this.onerror=null; this.src='https://i.ytimg.com/vi/tN30Dkyv4mo/hqdefault.jpg';"
+          alt="Unreal Engine Car Racing Preview"
+        />
+        <span class="play-badge" aria-hidden="true">▶</span>
+      </div>
+      <figcaption>
+        <strong>Car Racing</strong>
+        <span>
+            Here I used the physics engine and Take Recorder in Unreal Engine to capture a car race, which I then post-processed in After Effects.
+
+        </span>
+        <br>
+        <small class="project-meta">Unreal Engine · Take Recorder · After Effects</small>
+      </figcaption>
+    </figure>
+
+    <section class="related-projects">
+      <h3>YOU MAY ALSO LIKE</h3>
+      <div class="work-grid">
+        <a href="film.html" class="work-tile">
+          <img
+            class="yt-crop"
+            src="https://i.ytimg.com/vi/SrdnM4rrZg4/maxresdefault.jpg"
+            onerror="this.onerror=null; this.src='https://i.ytimg.com/vi/SrdnM4rrZg4/hqdefault.jpg';"
+            alt="Image Films &amp; Commercials"
+          />
+          <div class="tile-overlay">
+            <h2>FILM</h2>
+            <span>2027</span>
+          </div>
+        </a>
+
+        <a href="graficUX.html" class="work-tile">
+          <img src="pictures/Visitenkarte.jpeg" alt="Graphic &amp; UX Design Preview" />
+          <div class="tile-overlay">
+            <h2>GRAPHIC &amp; UX DESIGN</h2>
+            <span>2027</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="bottom-footer">
+    <div class="footer-statement">ART IS EVERYWHERE. DESIGN GIVES IT DIRECTION.</div>
+    <div class="footer-imprint">
+      <a href="impressum.html">IMPRESSUM</a>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.youtube-preview').forEach((box) => {
+      const loadVideo = () => {
+        const videoId = box.dataset.youtubeId;
+        const iframe = document.createElement('iframe');
+        iframe.src = `https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&rel=0`;
+        iframe.title = 'YouTube Video Player';
+        iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+        iframe.allowFullscreen = true;
+        box.innerHTML = '';
+        box.appendChild(iframe);
+      };
+
+      box.addEventListener('click', loadVideo);
+      box.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          loadVideo();
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>

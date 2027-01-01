@@ -9,7 +9,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Oswald:wght@500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
-<body>
+<body class="page-layout">
 
   <header class="top-header">
     <nav class="side-nav" aria-label="Hauptnavigation">
@@ -23,44 +23,91 @@
     </a>
   </header>
 
-  <main class="motion-minimal">
+  <main class="motion-minimal project-detail">
+    <div class="project-description">
+      <p>
+        In motion design, I translate brand messages and layouts into short, focused pieces for social media and campaigns. I mainly work in After Effects to animate precisely on the beat, giving transitions, typography and pacing a clear rhythm.
+      </p>
+      <p>
+        Depending on the project, my work covers concepting, keyframe choreography, sound syncing and export formats tailored for digital platforms.
+      </p>
+    </div>
+
     <article class="motion-item">
       <div class="motion-box">
-        <div class="youtube-preview" data-youtube-id="hyqstEb0028" role="button" tabindex="0" aria-label="Video abspielen: ExordJobanzeige">
-          <img src="https://i.ytimg.com/vi/hyqstEb0028/maxresdefault.jpg" alt="Exordjobanzeige Standbild" />
+        <div class="youtube-preview" data-youtube-id="hyqstEb0028" role="button" tabindex="0" aria-label="Video abspielen: Exord Jobanzeige">
+          <img src="https://i.ytimg.com/vi/hyqstEb0028/maxresdefault.jpg" alt="Exord Jobanzeige Standbild" />
           <span class="play-badge" aria-hidden="true">▶</span>
         </div>
       </div>
       <p class="motion-caption">
         Job advertisement created for Exord to recruit for a bookkeeping position.
+        <br>
+        <small class="project-meta">After Effects</small>
       </p>
     </article>
 
     <article class="motion-item">
       <div class="motion-box">
-        <div class="youtube-preview" data-youtube-id="uKmt0kPjHe0" role="button" tabindex="0" aria-label="Video abspielen: ExordStageWeb">
-          <img src="https://i.ytimg.com/vi/uKmt0kPjHe0/maxresdefault.jpg" alt="ExordStageWeb Standbild" />
+        <div class="youtube-preview" data-youtube-id="uKmt0kPjHe0" role="button" tabindex="0" aria-label="Video abspielen: Exord Stage Web">
+          <img src="https://i.ytimg.com/vi/uKmt0kPjHe0/maxresdefault.jpg" alt="Exord Stage Web Standbild" />
           <span class="play-badge" aria-hidden="true">▶</span>
         </div>
       </div>
       <p class="motion-caption">
         Exord was preparing to launch their new website, so I developed a social media motion to strengthen their online presence and support the launch.
+        <br>
+        <small class="project-meta">After Effects</small>
       </p>
     </article>
+
+    <section class="related-projects">
+      <h3>YOU MAY ALSO LIKE</h3>
+      <div class="work-grid">
+        <a href="film.html" class="work-tile">
+          <img
+            class="yt-crop"
+            src="https://i.ytimg.com/vi/SrdnM4rrZg4/maxresdefault.jpg"
+            onerror="this.onerror=null; this.src='https://i.ytimg.com/vi/SrdnM4rrZg4/hqdefault.jpg';"
+            alt="Image Films &amp; Commercials"
+          />
+          <div class="tile-overlay">
+            <h2>FILM</h2>
+            <span>2027</span>
+          </div>
+        </a>
+
+        <a href="graficUX.html" class="work-tile">
+          <img src="pictures/Visitenkarte.jpeg" alt="Graphic &amp; UX Design Vorschau" />
+          <div class="tile-overlay">
+            <h2>GRAPHIC &amp; UX DESIGN</h2>
+            <span>2027</span>
+          </div>
+        </a>
+      </div>
+    </section>
   </main>
+
+  <footer class="bottom-footer">
+    <div class="footer-statement">ART IS EVERYWHERE. DESIGN GIVES IT DIRECTION.</div>
+    <div class="footer-imprint">
+      <a href="impressum.html">IMPRESSUM</a>
+    </div>
+  </footer>
 
   <button type="button" class="scroll-top-btn" aria-label="Nach oben scrollen" onclick="window.scrollTo({ top: 0, behavior: 'smooth' })">
     ↑
   </button>
+
   <script>
     document.addEventListener('DOMContentLoaded', () => {
       const previews = document.querySelectorAll('.youtube-preview[data-youtube-id]');
-  
+
       const activatePlayer = (el) => {
         if (el.dataset.loaded === 'true') return;
         const id = el.dataset.youtubeId;
         const label = el.getAttribute('aria-label') || 'YouTube Video';
-  
+
         const iframe = document.createElement('iframe');
         iframe.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0`;
         iframe.title = label;
@@ -70,12 +117,12 @@
         iframe.style.width = '100%';
         iframe.style.height = '100%';
         iframe.style.border = '0';
-  
+
         el.dataset.loaded = 'true';
         el.innerHTML = '';
         el.appendChild(iframe);
       };
-  
+
       previews.forEach((el) => {
         el.addEventListener('click', () => activatePlayer(el));
         el.addEventListener('keydown', (e) => {
@@ -87,6 +134,6 @@
       });
     });
   </script>
-  
+
 </body>
 </html>
